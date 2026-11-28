@@ -1,0 +1,13 @@
+class Solution {
+    public boolean isPalindrome(String s) {
+        StringBuilder builder=new StringBuilder();
+        
+        String cleaned = s.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
+         builder.append(cleaned);
+        builder.reverse();
+        if(builder.toString().equals(cleaned)){
+            return true;
+        }
+        return false;
+    }
+}
