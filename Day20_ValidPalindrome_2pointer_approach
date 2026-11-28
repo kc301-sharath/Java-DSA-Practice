@@ -1,0 +1,22 @@
+class Solution {
+    public boolean isPalindrome(String s) {
+        int f=0;
+        
+        String cleaned = s.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
+        int last=cleaned.length()-1;
+        while(f<=last){
+            if(cleaned.charAt(f)==cleaned.charAt(last)){
+                
+                f++;
+                last--;
+            }
+            else{
+                return false;
+            }
+            
+        }
+
+        return true;
+
+    }
+}
